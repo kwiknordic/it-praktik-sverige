@@ -25,6 +25,8 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 ### Stockholm
 
 - [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Just Value](https://justvalue.se/lia/) – Sök LIA inom backend, webbutveckling eller UX-design. Även du som läser .NET kan söka. Bifoga CV och ange din praktikperiod.
+- [Sphinxly](https://www.sphinxly.se/flexform/cta_form-1-1-2-3) – Praktik på webbyrå för dig som går en yrkesutbildning. Du kan söka inom frontend, UX eller backend och bygga integrationer i .NET. Distans är möjligt.
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för backend. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
 - [TechSeed](https://techseed.teamtailor.com/sv/jobs/8509941-gor-din-lia-vfu-hos-oss-varen-2027) – Västerås. LIA eller VFU våren 2027 inom backend, data, maskininlärning och uppkopplade system.
 
@@ -32,6 +34,8 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 - [InFiNet Code](https://www.infinetcode.se/sv/careers) – Läser du systemutveckling på YH eller högskola? Tidigare LIA-studenter har arbetat med molntjänster. Beskriv vad du vill lära dig.
 - [OneNetwork Tech](https://onenetwork.se/karriar/jobb/lia-fullstack-utvecklare-2027) – LIA våren 2027 inom fullstack, backend, API:er och databaser. Sök senast 28 februari 2027.
+- [Opera](https://jobs.opera.com/jobs/8691717-summer-internship-2027-gothenburg) – Betald sommarpraktik på heltid juni–augusti 2027. Välj bland annat frontend, backend, AWS eller produktdesign. För studenter på relevanta utbildningar vid Chalmers eller Göteborgs universitet. Löpande urval.
+- [Sendify](https://careers.sendify.se/jobs/5220842-summer-internship-2027-software-engineering) – Betald sommarpraktik 2027 på heltid på kontoret. Arbeta med backend i Go, webbappen i React och TypeScript eller drift i AWS. Sök senast 31 december 2026.
 
 ### Linköping
 
@@ -59,18 +63,29 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Stockholm
 
+- [Just Value](https://justvalue.se/lia/) – Sök LIA inom backend, webbutveckling eller UX-design. Även du som läser .NET kan söka. Bifoga CV och ange din praktikperiod.
+- [Sphinxly](https://www.sphinxly.se/flexform/cta_form-1-1-2-3) – Praktik på webbyrå för dig som går en yrkesutbildning. Du kan söka inom frontend, UX eller backend och bygga integrationer i .NET. Distans är möjligt.
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för fullstack. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
 
 ### Göteborg
 
 - [InFiNet Code](https://www.infinetcode.se/sv/careers) – Läser du systemutveckling på YH eller högskola? Tidigare LIA-studenter har arbetat med fullstackutveckling. Beskriv vad du vill lära dig.
 - [OneNetwork Tech](https://onenetwork.se/karriar/jobb/lia-fullstack-utvecklare-2027) – LIA våren 2027 inom fullstack, backend, API:er och databaser. Sök senast 28 februari 2027.
+- [Sendify](https://careers.sendify.se/jobs/5220842-summer-internship-2027-software-engineering) – Betald sommarpraktik 2027 på heltid på kontoret. Arbeta med backend i Go, webbappen i React och TypeScript eller drift i AWS. Sök senast 31 december 2026.
 
 ## Frontend | UI/UX
 
 ### Stockholm
 
+- [Just Value](https://justvalue.se/lia/) – Sök LIA inom backend, webbutveckling eller UX-design. Även du som läser .NET kan söka. Bifoga CV och ange din praktikperiod.
+- [Sphinxly](https://www.sphinxly.se/flexform/cta_form-1-1-2-3) – Praktik på webbyrå för dig som går en yrkesutbildning. Du kan söka inom frontend, UX eller backend och bygga integrationer i .NET. Distans är möjligt.
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för frontend eller UX-design. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
+- [Webbkompaniet](https://webbkompaniet.se/lia-praktik-pa-webbyra/) – Arbeta med frontend, Drupal eller WordPress. För dig som har praktik i en eftergymnasial utbildning. Minst tio veckor, utan lön. Ansök via mejl.
+
+### Göteborg
+
+- [Opera](https://jobs.opera.com/jobs/8691717-summer-internship-2027-gothenburg) – Betald sommarpraktik på heltid juni–augusti 2027. Välj bland annat frontend, backend, AWS eller produktdesign. För studenter på relevanta utbildningar vid Chalmers eller Göteborgs universitet. Löpande urval.
+- [Sendify](https://careers.sendify.se/jobs/5220842-summer-internship-2027-software-engineering) – Betald sommarpraktik 2027 på heltid på kontoret. Arbeta med backend i Go, webbappen i React och TypeScript eller drift i AWS. Sök senast 31 december 2026.
 
 ## IT-tekniker | IT-support | Helpdesk
 
@@ -83,6 +98,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 - [Aspio](https://aspio.io/praktik/client-support/) – Hjälp kunder att lösa problem i webbtjänster under din LIA. Svenska och engelska krävs.
 - [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Datorhjälp](https://datorhjalp.se/web/pratik-hos-datorhjalp/) – Bromma. Reparera datorer och hjälp användare. Skicka själv CV och personligt brev. Tar även emot lokala skolelever för prao.
 - [E-mine](https://www.emine.se/academy/) – Solna. APL inom säkerhet i IT-system och industriella styrsystem för elever på gymnasiets yrkesprogram.
 - [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Hjälp användare i servicedesk eller arbeta med nätverk och lagring. För dig som läser på YH eller högskola.
 
@@ -159,6 +175,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Linköping
 
+- [Linköpings kommun](https://www.linkoping.se/arbete-och-lediga-jobb/studerande/praktik-och-examensarbete/for-dig-som-soker-praktikplats) – Läser du en eftergymnasial IT-utbildning med praktik? Sök via skolan om den använder Praktikplatsen, eller följ kommunens väg till intresseanmälan.
 - [Sectra](https://career.sectra.com/student-opportunities/) – Sommarpraktik för högskolestuderande inom mjukvara, medicinsk IT och säker kommunikation. Sök senast 17 februari 2027.
 
 ### Jönköping

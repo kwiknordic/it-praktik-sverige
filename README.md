@@ -80,7 +80,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 - [Just Value](https://justvalue.se/lia/) – Sök LIA inom backend, webbutveckling eller UX-design. Även du som läser .NET kan söka. Bifoga CV och ange din praktikperiod.
 - [Sphinxly](https://www.sphinxly.se/flexform/cta_form-1-1-2-3) – Praktik på webbyrå för dig som går en yrkesutbildning. Du kan söka inom frontend, UX eller backend och bygga integrationer i .NET. Distans är möjligt.
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för frontend eller UX-design. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
-- [Webbkompaniet](https://webbkompaniet.se/lia-praktik-pa-webbyra/) – Arbeta med frontend, Drupal eller WordPress. För dig som har praktik i en eftergymnasial utbildning. Minst tio veckor, utan lön. Ansök via mejl.
+- [Webbkompaniet](https://webbkompaniet.se/lia-praktik-pa-webbyra/) – Arbeta med frontend, Drupal eller WordPress. För dig som har praktik i en eftergymnasial utbildning. Ansök via mejl.
 
 ### Göteborg
 

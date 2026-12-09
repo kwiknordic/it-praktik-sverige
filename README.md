@@ -4,6 +4,8 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 APL är arbetsplatsförlagt lärande, LIA är lärande i arbete inom yrkeshögskolan och VFU är verksamhetsförlagd utbildning. Kontrollera hos arbetsgivaren att din utbildning och praktikperiod passar.
 
+Under varje roll visas rikstäckande ansökningsvägar först. Därefter följer pendlingsområden med centralorten som rubrik. En närliggande ort kan ingå om resan med kollektivtrafik mellan orternas stationer tar högst 90 minuter enkel väg. Kontrollera även anslutningen till arbetsplatsen.
+
 ## Innehåll
 
 - [IT-support och servicedesk](#it-support-och-servicedesk)
@@ -17,86 +19,309 @@ APL är arbetsplatsförlagt lärande, LIA är lärande i arbete inom yrkeshögsk
 
 ## IT-support och servicedesk
 
-- [Aspio](https://aspio.io/praktik/client-support/) – Stockholm. LIA inom kundsupport och teknisk felsökning av SaaS-tjänster. Svenska och engelska krävs.
-- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+### Gävle
+
+- [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
+
+### Göteborg
+
 - [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
 - [Göteborgs Stad](https://goteborg.se/wps/portal?uri=gbglnk%3A202429161128582) – Göteborg. APL för yrkesgymnasium och komvux. Fråga efter datateknik eller programmering och stäm av placeringen med skolan.
-- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Örebro. Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
 - [OneNetwork Tech](https://onenetwork.se/karriar/jobb/praktik-it-support-2027) – Göteborg. Praktik inom Windows och Microsoft 365. Sista ansökningsdag 31 mars 2027.
 - [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
-- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg eller Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Halmstad
+
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Jönköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Jönköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Kalmar län
+
 - [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Kalmar län. Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
+
+### Karlstad
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Karlstad, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Linköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Linköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
+
+### Malmö
+
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
+
+### Stockholm
+
+- [Aspio](https://aspio.io/praktik/client-support/) – Stockholm. LIA inom kundsupport och teknisk felsökning av SaaS-tjänster. Svenska och engelska krävs.
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
+
+### Västerås
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Örebro
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Örebro, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
+- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Örebro. Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
 
 ## Drift, nätverk och moln
 
-- [Arm](https://careers.arm.com/en/job/lund/software-intern-tools-and-infrastructure-gpu/33099/103771885232) – Lund. Cirka tio veckors sommarpraktik från juni 2027 inom mjukvaruverktyg och infrastruktur för GPU-utveckling.
-- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+### Hela Sverige
+
 - [Ericsson](https://www.ericsson.com/en/careers/global-locations/sweden/summer-internship) – Flera orter. Återkommande sommarpraktik inom teknisk forskning och utveckling, bland annat datateknik och telekommunikation. Se programmet för årets roller och datum.
-- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student) – Jönköping. Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
-- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Örebro. Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
 - [Nordlo](https://nordlo.com/karriar/lediga-jobb) – Flera orter. Spontanansökan för praktik och LIA inom molntjänster och infrastruktur. Ange önskat kontor.
-- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
-- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg eller Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
-- [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Kalmar län. Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
 - [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Flera orter. Löpande intresseanmälan för LIA och praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
+
+### Göteborg
+
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Halmstad
+
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Jönköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Jönköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student) – Jönköping. Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
+
+### Kalmar län
+
+- [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Kalmar län. Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
+
+### Karlstad
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Karlstad, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Linköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Linköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
+
+### Malmö
+
+- [Arm](https://careers.arm.com/en/job/lund/software-intern-tools-and-infrastructure-gpu/33099/103771885232) – Lund. Cirka tio veckors sommarpraktik från juni 2027 inom mjukvaruverktyg och infrastruktur för GPU-utveckling.
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
+
+### Stockholm
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
+
+### Västerås
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Örebro
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Örebro, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Örebro. Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
+- [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Stockholm, Göteborg, Malmö, Örebro och Linköping. Öppen ansökan för YH och högskola inom servicedesk, nätverk, lagring och virtualisering.
 
 ## IT- och OT-säkerhet
 
-- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
-- [E-mine](https://www.emine.se/academy/) – Solna. APL inom IT- och OT-säkerhet för elever på gymnasiets yrkesprogram.
-- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Örebro. Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
-- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg eller Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
-- [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Kalmar län. Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
-- [Sectra](https://career.sectra.com/student-opportunities/) – Linköping. Sommarpraktik för högskolestuderande inom mjukvara, medicinsk IT och säker kommunikation. Sök senast 17 februari 2027.
+### Hela Sverige
+
 - [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Flera orter. Löpande intresseanmälan för LIA och praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
+
+### Göteborg
+
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Halmstad
+
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Jönköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Jönköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Kalmar län
+
+- [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Kalmar län. Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
+
+### Karlstad
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Karlstad, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Linköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Linköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Sectra](https://career.sectra.com/student-opportunities/) – Linköping. Sommarpraktik för högskolestuderande inom mjukvara, medicinsk IT och säker kommunikation. Sök senast 17 februari 2027.
+
+### Stockholm
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [E-mine](https://www.emine.se/academy/) – Solna. APL inom IT- och OT-säkerhet för elever på gymnasiets yrkesprogram.
+
+### Västerås
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Örebro
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Örebro, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Örebro. Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
 
 ## System- och mjukvaruutveckling
 
-- [Arm](https://careers.arm.com/en/job/lund/software-intern-tools-and-infrastructure-gpu/33099/103771885232) – Lund. Cirka tio veckors sommarpraktik från juni 2027 inom mjukvaruverktyg och infrastruktur för GPU-utveckling.
+### Hela Sverige
+
+- [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Flera orter. Löpande intresseanmälan för LIA och praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
+
+### Gävle
+
+- [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
+
+### Göteborg
+
 - [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
 - [Göteborgs Stad](https://goteborg.se/wps/portal?uri=gbglnk%3A202429161128582) – Göteborg. APL för yrkesgymnasium och komvux. Fråga efter datateknik eller programmering och stäm av placeringen med skolan.
 - [InFiNet Code](https://www.infinetcode.se/sv/careers) – Göteborg. LIA inom systemutveckling för studerande på YH eller högskola.
-- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student) – Jönköping. Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
 - [OneNetwork Tech](https://onenetwork.se/karriar/jobb/lia-fullstack-utvecklare-2027) – Göteborg. LIA våren 2027 inom fullstack, backend, API:er och databaser. Sök senast 28 februari 2027.
-- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg eller Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Halmstad
+
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Jönköping
+
+- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student) – Jönköping. Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
+
+### Linköping
+
 - [Sectra](https://career.sectra.com/student-opportunities/) – Linköping. Sommarpraktik för högskolestuderande inom mjukvara, medicinsk IT och säker kommunikation. Sök senast 17 februari 2027.
+
+### Malmö
+
+- [Arm](https://careers.arm.com/en/job/lund/software-intern-tools-and-infrastructure-gpu/33099/103771885232) – Lund. Cirka tio veckors sommarpraktik från juni 2027 inom mjukvaruverktyg och infrastruktur för GPU-utveckling.
+
+### Stockholm
+
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Intresseanmälan inom utveckling, UX och analys. Vid senaste kontrollen tog banken emot intresseanmälningar men saknade LIA-platser.
 - [TechSeed](https://techseed.teamtailor.com/sv/jobs/8509941-gor-din-lia-vfu-hos-oss-varen-2027) – Västerås. LIA eller VFU våren 2027 inom backend, data, maskininlärning och uppkopplade system.
-- [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Flera orter. Löpande intresseanmälan för LIA och praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
+
+### Västerås
+
+- [TechSeed](https://techseed.teamtailor.com/sv/jobs/8509941-gor-din-lia-vfu-hos-oss-varen-2027) – Västerås. LIA eller VFU våren 2027 inom backend, data, maskininlärning och uppkopplade system.
+
+### Örebro
+
+- [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
 
 ## Data, BI och AI
 
-- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+### Gävle
+
 - [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
+
+### Göteborg
+
+- [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Halmstad
+
+- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Jönköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Jönköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
 - [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student) – Jönköping. Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
-- [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg eller Halmstad. Praktik på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
+
+### Karlstad
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Karlstad, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Linköping
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Linköping, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+
+### Stockholm
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Intresseanmälan inom utveckling, UX och analys. Vid senaste kontrollen tog banken emot intresseanmälningar men saknade LIA-platser.
 - [TechSeed](https://techseed.teamtailor.com/sv/jobs/8509941-gor-din-lia-vfu-hos-oss-varen-2027) – Västerås. LIA eller VFU våren 2027 inom backend, data, maskininlärning och uppkopplade system.
 
+### Västerås
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [TechSeed](https://techseed.teamtailor.com/sv/jobs/8509941-gor-din-lia-vfu-hos-oss-varen-2027) – Västerås. LIA eller VFU våren 2027 inom backend, data, maskininlärning och uppkopplade system.
+
+### Örebro
+
+- [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Örebro, Region Mitt. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [CAB Group](https://cabgroup.teamtailor.com/connect) – Örebro, Göteborg och Gävle. Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
+
 ## UX och design
+
+### Stockholm
 
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Intresseanmälan inom utveckling, UX och analys. Vid senaste kontrollen tog banken emot intresseanmälningar men saknade LIA-platser.
 
 ## Verksamhetsutveckling och digitalisering
 
+### Göteborg
+
 - [Göteborgsregionen (GR)](https://goteborgsregionen.se/jobba-hos-oss/praktisera-hos-oss) – Göteborg. Praktik våren 2027 inom IT och digitalisering för relevanta eftergymnasiala utbildningar och arbetsmarknadsprogram.
-- [Karlstads kommun](https://karlstad.se/jobba-hos-oss/student/praktikplatser-och-examensarbeten) – Karlstad. Eftergymnasial praktik eller LIA. Ange intresse för IT, verksamhetssystem eller digitala projekt.
-- [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Kalmar län. Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
 - [Västra Götalandsregionen](https://vgregion.varbi.com/se/what:job/jobID:992757/) – Göteborg. LIA med agilt projektarbete och förändringsledning i en BI-enhet. Sök senast 17 december 2026.
 - [Västra Götalandsregionen](https://vgregion.varbi.com/what:job/jobID:995278/where:4/) – Mölndal och Göteborg. Verksamhets- och processutveckling våren 2027 för LIA eller högskolepraktik. Sista ansökningsdag 9 december 2026.
 
+### Kalmar län
+
+- [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Kalmar län. Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
+
+### Karlstad
+
+- [Karlstads kommun](https://karlstad.se/jobba-hos-oss/student/praktikplatser-och-examensarbeten) – Karlstad. Eftergymnasial praktik eller LIA. Ange intresse för IT, verksamhetssystem eller digitala projekt.
+
 ## Allmän IT-praktik och valfri inriktning
 
-- [CSN](https://www.csn.se/om-csn/jobba-hos-oss/examensarbete-och-praktik.html#h-Praktik) – Sundsvall. Intresseanmälan till IT-avdelningen. Högskole- och YH-praktik prioriteras. Bekräfta placeringsort.
+### Hela Sverige
+
 - [Ericsson](https://www.ericsson.com/en/careers/global-locations/sweden/summer-internship) – Flera orter. Återkommande sommarpraktik inom teknisk forskning och utveckling, bland annat datateknik och telekommunikation. Se programmet för årets roller och datum.
+
+### Göteborg
+
 - [Göteborg Energi](https://www.goteborgenergi.se/om-oss/jobba-med-oss/praktik) – Göteborg. Årlig praktikansökan där du kan önska IT eller digital arbetsplats. Försäkring via utbildnings- eller praktikaktören krävs.
 - [Göteborgs Stad](https://goteborg.se/wps/portal?uri=gbglnk%3A202429161128582) – Göteborg. APL för yrkesgymnasium och komvux. Fråga efter datateknik eller programmering och stäm av placeringen med skolan.
 - [Göteborgsregionen (GR)](https://goteborgsregionen.se/jobba-hos-oss/praktisera-hos-oss) – Göteborg. Praktik våren 2027 inom IT och digitalisering för relevanta eftergymnasiala utbildningar och arbetsmarknadsprogram.
+
+### Karlstad
+
 - [Karlstads kommun](https://karlstad.se/jobba-hos-oss/student/praktikplatser-och-examensarbeten) – Karlstad. Eftergymnasial praktik eller LIA. Ange intresse för IT, verksamhetssystem eller digitala projekt.
-- [Umeå kommun](https://umea.varbi.com/se/apply/spontaneousquick/5718/) – Umeå. Välj IT-praktik i kommunens intresseanmälan.
+
+### Stockholm
+
 - [Västerås stad](https://www.vasteras.se/jobba-hos-oss/student/praktisera-hos-oss.html) – Västerås. Studerande på YH, högskola eller universitet kan önska IT i stadens intresseanmälan.
+
+### Sundsvall
+
+- [CSN](https://www.csn.se/om-csn/jobba-hos-oss/examensarbete-och-praktik.html#h-Praktik) – Sundsvall. Intresseanmälan till IT-avdelningen. Högskole- och YH-praktik prioriteras. Bekräfta placeringsort.
+
+### Umeå
+
+- [Umeå kommun](https://umea.varbi.com/se/apply/spontaneousquick/5718/) – Umeå. Välj IT-praktik i kommunens intresseanmälan.
+
+### Västerås
+
+- [Västerås stad](https://www.vasteras.se/jobba-hos-oss/student/praktisera-hos-oss.html) – Västerås. Studerande på YH, högskola eller universitet kan önska IT i stadens intresseanmälan.
+
+### Örebro
+
 - [Örebroporten](https://www.orebroporten.se/karriar/) – Örebro. Önska IT eller digitalisering i praktikformuläret. Ansökningar granskas i januari, april, september och november.
 
 ## Bidra
 
-Tipsa om en ansökningsväg via ett ärende eller en pull request. Ange arbetsgivarens länk, ort, praktikform och eventuell sista ansökningsdag. Lägg samma ansökan under varje relevant roll och använd den allmänna gruppen när inriktningen är öppen.
+Tipsa om en ansökningsväg via ett ärende eller en pull request. Ange arbetsgivarens länk, ort, praktikform och eventuell sista ansökningsdag. Lägg samma ansökan under varje relevant roll och använd den allmänna gruppen när inriktningen är öppen. Lägg rikstäckande ansökningar en gång under Hela Sverige inom varje relevant roll. Ange den faktiska praktikorten när du lägger till en regional ansökan.

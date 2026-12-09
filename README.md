@@ -19,7 +19,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Hela Sverige
 
-- [Nordlo](https://nordlo.com/karriar/lediga-jobb) – Spontanansökan för praktik inom molntjänster och infrastruktur. Ange önskat kontor.
+- [Nordlo](https://nordlo.varbi.com/what:spontaneous/jobID:5903/) – Spontanansökan för praktik inom molntjänster och infrastruktur. Ange önskat kontor.
 - [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Löpande intresseanmälan för praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
 
 ### Stockholm
@@ -91,7 +91,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Hela Sverige
 
-- [Nordlo](https://nordlo.com/karriar/lediga-jobb) – Spontanansökan för praktik inom molntjänster och infrastruktur. Ange önskat kontor.
+- [Nordlo](https://nordlo.varbi.com/what:spontaneous/jobID:5903/) – Spontanansökan för praktik inom molntjänster och infrastruktur. Ange önskat kontor.
 - [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Löpande intresseanmälan för praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
 
 ### Stockholm
@@ -148,7 +148,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Kalmar län
 
-- [Region Kalmar län](https://regionkalmar.se/jobb-och-karriar/att-jobba-hos-oss/yrken-och-arbetsplatser/jobba-med-it/) – Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
+- [Region Kalmar län](https://regionkalmar.varbi.com/se/what:spontaneous/jobID:4676/) – Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
 
 ## Allmän IT-praktik
 
@@ -180,12 +180,12 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Jönköping
 
-- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student) – Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
+- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student/praktikanter-till-utveckling--och-digitaliseringsavdelningen) – Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
 
 ### Örebro
 
 - [CAB Group](https://cabgroup.teamtailor.com/connect) – Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
-- [Örebroporten](https://www.orebroporten.se/karriar/) – Önska IT eller digitalisering i praktikformuläret. Ansökningar granskas i januari, april, september och november.
+- [Örebroporten](https://www.orebroporten.se/kontakt/?choice=prao_lia) – Önska IT eller digitalisering i praktikformuläret. Ansökningar granskas i januari, april, september och november.
 
 ### Gävle
 
@@ -205,7 +205,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Sundsvall
 
-- [CSN](https://www.csn.se/om-csn/jobba-hos-oss/examensarbete-och-praktik.html#h-Praktik) – Intresseanmälan till IT-avdelningen. Högskole- och YH-praktik prioriteras. Bekräfta placeringsort.
+- [CSN](https://www.csn.se/4.6e508648180d907a84a405.html?rmpage=apply&rmjob=547&rmlang=SE) – Intresseanmälan till IT-avdelningen. Högskole- och YH-praktik prioriteras. Bekräfta placeringsort.
 
 ## Bidra
 

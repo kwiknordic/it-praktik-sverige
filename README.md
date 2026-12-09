@@ -2,9 +2,10 @@
 
 Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i Sverige. Välj din kurs och sedan den region där du vill göra praktik. Under Allmän IT-praktik finns öppna ansökningar och praktik inom andra IT-områden.
 
-APL är arbetsplatsförlagt lärande, LIA är lärande i arbete inom yrkeshögskolan och VFU är verksamhetsförlagd utbildning. Kontrollera hos arbetsgivaren att din utbildning och praktikperiod passar.
-
-Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter följer pendlingsområdena i fallande ordning efter folkmängden i centralortens län den 31 december 2025, enligt [SCB:s befolkningsstatistik](https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/befolkningstathet-i-sverige/). En närliggande ort kan ingå om resan med kollektivtrafik mellan orternas stationer tar högst 90 minuter enkel väg. Kontrollera även anslutningen till arbetsplatsen.
+- **Praktik** är ett samlingsnamn för att lära sig ett yrke på en arbetsplats. I annonsen står vem som kan söka.
+- **APL** betyder arbetsplatsförlagt lärande. Det ingår bland annat i yrkesutbildningar på gymnasiet och komvux.
+- **LIA** betyder lärande i arbete. Det är praktik som ingår i en yrkeshögskoleutbildning.
+- **VFU** betyder verksamhetsförlagd utbildning. Det är en del av utbildningen som du gör på en arbetsplats, till exempel under en högskoleutbildning.
 
 ## Innehåll
 
@@ -18,13 +19,13 @@ Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter f�
 
 ### Hela Sverige
 
-- [Nordlo](https://nordlo.com/karriar/lediga-jobb) – Spontanansökan för praktik och LIA inom molntjänster och infrastruktur. Ange önskat kontor.
-- [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Löpande intresseanmälan för LIA och praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
+- [Nordlo](https://nordlo.com/karriar/lediga-jobb) – Spontanansökan för praktik inom molntjänster och infrastruktur. Ange önskat kontor.
+- [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Löpande intresseanmälan för praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
 
 ### Stockholm
 
 - [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – Västerås. LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
-- [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för backend. Banken tar emot intresseanmälningar men saknar för närvarande LIA-platser.
+- [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för backend. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
 - [TechSeed](https://techseed.teamtailor.com/sv/jobs/8509941-gor-din-lia-vfu-hos-oss-varen-2027) – Västerås. LIA eller VFU våren 2027 inom backend, data, maskininlärning och uppkopplade system.
 
 ### Göteborg
@@ -43,7 +44,7 @@ Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter f�
 ### Örebro
 
 - [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
-- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
+- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Öppen ansökan om praktik inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
 
 ### Karlstad
 
@@ -58,7 +59,7 @@ Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter f�
 
 ### Stockholm
 
-- [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för fullstack. Banken tar emot intresseanmälningar men saknar för närvarande LIA-platser.
+- [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för fullstack. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
 
 ### Göteborg
 
@@ -69,14 +70,14 @@ Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter f�
 
 ### Stockholm
 
-- [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för frontend eller UX-design. Banken tar emot intresseanmälningar men saknar för närvarande LIA-platser.
+- [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för frontend eller UX-design. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
 
 ## IT-tekniker | IT-support | Helpdesk
 
 ### Hela Sverige
 
-- [Nordlo](https://nordlo.com/karriar/lediga-jobb) – Spontanansökan för praktik och LIA inom molntjänster och infrastruktur. Ange önskat kontor.
-- [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Löpande intresseanmälan för LIA och praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
+- [Nordlo](https://nordlo.com/karriar/lediga-jobb) – Spontanansökan för praktik inom molntjänster och infrastruktur. Ange önskat kontor.
+- [Tele2](https://emp.jobylon.com/jobs/252489-tele2-sweden-ab-liapraktik-pa-tele2-intresseanmalan/) – Löpande intresseanmälan för praktik inom nätverk, säkerhet, moln och utveckling. Ange ort och period.
 
 ### Stockholm
 
@@ -114,7 +115,7 @@ Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter f�
 
 - [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
 - [CAB Group](https://cabgroup.teamtailor.com/connect) – Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
-- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Öppen praktik- och LIA-ansökan inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
+- [K3 Nordic](https://praktik.se/praktikplatser/data-it/lia-praktik-oppen-ansokan/b9e517e5-2a62-4f6a-8757-a8dd5a8019ae) – Öppen ansökan om praktik inom support, AWS, DevOps, nätverk och säkerhet via Praktik.se.
 - [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Hjälp användare i servicedesk eller arbeta med nätverk och lagring. För dig som läser på YH eller högskola.
 
 ### Gävle
@@ -150,7 +151,7 @@ Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter f�
 - [Göteborgs Stad](https://goteborg.se/wps/portal?uri=gbglnk%3A202429161128582) – APL för yrkesgymnasium och komvux. Fråga efter datateknik eller programmering och stäm av placeringen med skolan.
 - [Göteborgsregionen (GR)](https://goteborgsregionen.se/jobba-hos-oss/praktisera-hos-oss) – Praktik våren 2027 inom IT och digitalisering för relevanta eftergymnasiala utbildningar och arbetsmarknadsprogram.
 - [Västra Götalandsregionen](https://vgregion.varbi.com/se/what:job/jobID:992757/) – LIA där du hjälper ett team som arbetar med dataanalys att driva projekt och införa nya arbetssätt. Sök senast 17 december 2026.
-- [Västra Götalandsregionen](https://vgregion.varbi.com/what:job/jobID:995278/where:4/) – Mölndal och Göteborg. Verksamhets- och processutveckling våren 2027 för LIA eller högskolepraktik. Sista ansökningsdag 9 december 2026.
+- [Västra Götalandsregionen](https://vgregion.varbi.com/what:job/jobID:995278/where:4/) – Mölndal och Göteborg. Verksamhets- och processutveckling våren 2027 för dig som gör praktik genom yrkeshögskolan eller högskolan. Sista ansökningsdag 9 december 2026.
 
 ### Malmö
 
@@ -175,7 +176,7 @@ Under varje kursgrupp visas rikstäckande ansökningsvägar först. Därefter f�
 
 ### Karlstad
 
-- [Karlstads kommun](https://karlstad.se/jobba-hos-oss/student/praktikplatser-och-examensarbeten) – Eftergymnasial praktik eller LIA. Ange intresse för IT, verksamhetssystem eller digitala projekt.
+- [Karlstads kommun](https://karlstad.se/jobba-hos-oss/student/praktikplatser-och-examensarbeten) – Eftergymnasial praktik. Ange intresse för IT, verksamhetssystem eller digitala projekt.
 
 ### Västerås
 

@@ -1,6 +1,6 @@
 # IT-praktik i Sverige [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i Sverige. Välj din kurs och sedan den region där du vill göra praktik. Under Allmän IT-praktik finns öppna ansökningar och praktik inom andra IT-områden.
+Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i Sverige. Välj din kurs och sedan den region där du vill göra praktik. Om du vill föreslå en egen inriktning, se Öppen ansökan inom IT.
 
 - **Praktik** är ett samlingsnamn för att lära sig ett yrke på en arbetsplats. I annonsen står vem som kan söka.
 - **APL** betyder arbetsplatsförlagt lärande. Det ingår bland annat i yrkesutbildningar på gymnasiet och komvux.
@@ -13,7 +13,9 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 - [Fullstack | .NET](#fullstack--net)
 - [Frontend | UI/UX](#frontend--uiux)
 - [IT-tekniker | IT-support | Helpdesk](#it-tekniker--it-support--helpdesk)
-- [Allmän IT-praktik](#allmän-it-praktik)
+- [Teknisk FoU och mjukvaruutveckling](#teknisk-fou-och-mjukvaruutveckling)
+- [IT-projekt och verksamhetsutveckling](#it-projekt-och-verksamhetsutveckling)
+- [Öppen ansökan inom IT](#öppen-ansökan-inom-it)
 
 ## Backend | Python | AWS | Cloud
 
@@ -44,6 +46,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 ### Jönköping
 
 - [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student/praktikanter-till-utveckling--och-digitaliseringsavdelningen) – Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
 
 ### Örebro
 
@@ -133,6 +136,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 ### Jönköping
 
 - [Atea Region Mitt](https://www.atea.se/karriar/ledigt-jobb/?id=2909&name=Spontanansokan%2Bfor%2BLIA%2B-%2BRegion%2BMitt&type=Country) – LIA på flera orter inom support, nätverk, moln, infrastruktur, säkerhet och AI. Sök senast 28 maj 2027.
+- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student/praktikanter-till-utveckling--och-digitaliseringsavdelningen) – Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
 
 ### Halmstad
 
@@ -161,24 +165,11 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 - [Region Kalmar län](https://regionkalmar.varbi.com/se/what:spontaneous/jobID:4676/) – Intresseanmälan till IT-verksamheten inom support, systemdrift, säkerhet och digital utveckling.
 
-## Allmän IT-praktik
+## Teknisk FoU och mjukvaruutveckling
 
 ### Hela Sverige
 
 - [Ericsson](https://www.ericsson.com/en/careers/global-locations/sweden/summer-internship) – Återkommande sommarpraktik inom teknisk forskning och utveckling, bland annat datateknik och telekommunikation. Se programmet för årets roller och datum.
-
-### Stockholm
-
-- [Västerås stad](https://www.vasteras.se/jobba-hos-oss/student/praktisera-hos-oss.html) – Västerås. Studerande på YH, högskola eller universitet kan önska IT i stadens intresseanmälan.
-
-### Göteborg
-
-- [CAB Group](https://cabgroup.teamtailor.com/connect) – Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
-- [Göteborg Energi](https://www.goteborgenergi.se/om-oss/jobba-med-oss/praktik) – Årlig praktikansökan där du kan önska IT eller digital arbetsplats. Försäkring via utbildnings- eller praktikaktören krävs.
-- [Göteborgs Stad](https://goteborg.se/wps/portal?uri=gbglnk%3A202429161128582) – APL för yrkesgymnasium och komvux. Fråga efter datateknik eller programmering och stäm av placeringen med skolan.
-- [Göteborgsregionen (GR)](https://goteborgsregionen.se/jobba-hos-oss/praktisera-hos-oss) – Praktik våren 2027 inom IT och digitalisering för relevanta eftergymnasiala utbildningar och arbetsmarknadsprogram.
-- [Västra Götalandsregionen](https://vgregion.varbi.com/se/what:job/jobID:992757/) – LIA där du hjälper ett team som arbetar med dataanalys att driva projekt och införa nya arbetssätt. Sök senast 17 december 2026.
-- [Västra Götalandsregionen](https://vgregion.varbi.com/what:job/jobID:995278/where:4/) – Mölndal och Göteborg. Verksamhets- och processutveckling våren 2027 för dig som gör praktik genom yrkeshögskolan eller högskolan. Sista ansökningsdag 9 december 2026.
 
 ### Malmö
 
@@ -186,37 +177,24 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ### Linköping
 
-- [Linköpings kommun](https://www.linkoping.se/arbete-och-lediga-jobb/studerande/praktik-och-examensarbete/for-dig-som-soker-praktikplats) – Läser du en eftergymnasial IT-utbildning med praktik? Sök via skolan om den använder Praktikplatsen, eller följ kommunens väg till intresseanmälan.
 - [Sectra](https://career.sectra.com/student-opportunities/) – Sommarpraktik för högskolestuderande inom mjukvara, medicinsk IT och säker kommunikation. Sök senast 17 februari 2027.
 
-### Jönköping
+## IT-projekt och verksamhetsutveckling
 
-- [Jordbruksverket](https://jordbruksverket.se/om-jordbruksverket/jobba-hos-oss/for-dig-som-student/praktikanter-till-utveckling--och-digitaliseringsavdelningen) – Eftergymnasial IT-praktik våren 2027 inom utveckling, datateknik, BI, AI och infrastruktur. Sök senast 15 januari 2027.
+### Göteborg
 
-### Örebro
+- [Västra Götalandsregionen](https://vgregion.varbi.com/se/what:job/jobID:992757/) – LIA där du hjälper ett team som arbetar med dataanalys att driva projekt och införa nya arbetssätt. Sök senast 17 december 2026.
 
-- [CAB Group](https://cabgroup.teamtailor.com/connect) – Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
-- [Örebroporten](https://www.orebroporten.se/kontakt/?choice=prao_lia) – Önska IT eller digitalisering i praktikformuläret. Ansökningar granskas i januari, april, september och november.
+## Öppen ansökan inom IT
 
-### Gävle
-
-- [CAB Group](https://cabgroup.teamtailor.com/connect) – Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
-
-### Karlstad
-
-- [Karlstads kommun](https://karlstad.se/jobba-hos-oss/student/praktikplatser-och-examensarbeten) – Eftergymnasial praktik. Ange intresse för IT, verksamhetssystem eller digitala projekt.
-
-### Västerås
-
-- [Västerås stad](https://www.vasteras.se/jobba-hos-oss/student/praktisera-hos-oss.html) – Studerande på YH, högskola eller universitet kan önska IT i stadens intresseanmälan.
-
-### Umeå
-
-- [Umeå kommun](https://umea.varbi.com/se/apply/spontaneousquick/5718/) – Välj IT-praktik i kommunens intresseanmälan.
-
-### Sundsvall
-
-- [CSN](https://www.csn.se/4.6e508648180d907a84a405.html?rmpage=apply&rmjob=547&rmlang=SE) – Intresseanmälan till IT-avdelningen. Högskole- och YH-praktik prioriteras. Bekräfta placeringsort.
+- **Göteborg** · [Göteborg Energi](https://www.goteborgenergi.se/om-oss/jobba-med-oss/praktik) – Årlig praktikansökan där du kan önska IT eller digital arbetsplats. Försäkring via utbildnings- eller praktikaktören krävs.
+- **Göteborg** · [Göteborgsregionen (GR)](https://goteborgsregionen.se/jobba-hos-oss/praktisera-hos-oss) – Praktik våren 2027 inom IT och digitalisering för relevanta eftergymnasiala utbildningar och arbetsmarknadsprogram.
+- **Linköping** · [Linköpings kommun](https://www.linkoping.se/arbete-och-lediga-jobb/studerande/praktik-och-examensarbete/for-dig-som-soker-praktikplats) – Läser du en eftergymnasial IT-utbildning med praktik? Sök via skolan om den använder Praktikplatsen, eller följ kommunens väg till intresseanmälan.
+- **Örebro** · [Örebroporten](https://www.orebroporten.se/kontakt/?choice=prao_lia) – Önska IT eller digitalisering i praktikformuläret. Ansökningar granskas i januari, april, september och november.
+- **Karlstad** · [Karlstads kommun](https://karlstad.se/jobba-hos-oss/student/praktikplatser-och-examensarbeten) – Eftergymnasial praktik. Ange intresse för IT, verksamhetssystem eller digitala projekt.
+- **Västerås** · [Västerås stad](https://www.vasteras.se/jobba-hos-oss/student/praktisera-hos-oss.html) – Studerande på YH, högskola eller universitet kan önska IT i stadens intresseanmälan.
+- **Umeå** · [Umeå kommun](https://umea.varbi.com/se/apply/spontaneousquick/5718/) – Välj IT-praktik i kommunens intresseanmälan.
+- **Sundsvall** · [CSN](https://www.csn.se/4.6e508648180d907a84a405.html?rmpage=apply&rmjob=547&rmlang=SE) – Intresseanmälan till IT-avdelningen. Högskole- och YH-praktik prioriteras. Bekräfta placeringsort.
 
 ## Bidra
 

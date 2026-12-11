@@ -75,9 +75,14 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 ## Frontend | UI/UX
 
+### Hela Sverige
+
+- [Hey Sid](https://www.heysid.com/careers) – Välj ”UX / Website Internship” för att söka praktik inom UX och webb på distans.
+
 ### Stockholm
 
 - [Just Value](https://justvalue.se/lia/) – Sök LIA inom backend, webbutveckling eller UX-design. Även du som läser .NET kan söka. Bifoga CV och ange din praktikperiod.
+- [RiseRank](https://riserank.teamtailor.com/jobs/7528209-webbutvecklare-lia-react-ux-riserank) – LIA med React, Next.js och UX/UI för dig som går sista året på en utbildning inom webbutveckling, frontend eller UX. Start omgående.
 - [Sphinxly](https://www.sphinxly.se/flexform/cta_form-1-1-2-3) – Praktik på webbyrå för dig som går en yrkesutbildning. Du kan söka inom frontend, UX eller backend och bygga integrationer i .NET. Distans är möjligt.
 - [Svea Bank](https://career.svea.com/jobs/7498971-intresseanmalan-for-praktik-lia-inom-it-systemutveckling-eller-ux-pa-svea-bank) – Solna. Anmäl intresse för frontend eller UX-design. Banken tar emot intresseanmälningar men kan för närvarande inte ta emot studerande från yrkeshögskolan för deras praktikperiod.
 - [Webbkompaniet](https://webbkompaniet.se/lia-praktik-pa-webbyra/) – Arbeta med frontend, Drupal eller WordPress. För dig som har praktik i en eftergymnasial utbildning. Ansök via mejl.
@@ -86,6 +91,11 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 - [Opera](https://jobs.opera.com/jobs/8691717-summer-internship-2027-gothenburg) – Betald sommarpraktik på heltid juni–augusti 2027. Välj bland annat frontend, backend, AWS eller produktdesign. För studenter på relevanta utbildningar vid Chalmers eller Göteborgs universitet. Löpande urval.
 - [Sendify](https://careers.sendify.se/jobs/5220842-summer-internship-2027-software-engineering) – Betald sommarpraktik 2027 på heltid på kontoret. Arbeta med backend i Go, webbappen i React och TypeScript eller drift i AWS. Sök senast 31 december 2026.
+- [SKF](https://career.skf.com/job/Gothenburg-UX-Intern/1459261233/) – Tre LIA-platser inom UX-design våren 2027 för dig som läser UX, interaktionsdesign eller liknande på svensk yrkeshögskola. Hybridarbete och löpande urval. Bifoga CV, portfolio och ett kort personligt brev.
+
+### Jönköping
+
+- [Wirke](https://wirke.se/karriar) – Webbyrå som främst tar emot praktikanter från YH och högskola. Byrån arbetar med bland annat WordPress och Laravel. Mejla kontaktpersonen under Praktik och fråga om din period.
 
 ## IT-tekniker | IT-support | Helpdesk
 
@@ -106,6 +116,7 @@ Spontanansökningar, intresseanmälningar och utlysta praktikplatser inom IT i S
 
 - [CAB Group](https://cabgroup.teamtailor.com/connect) – Bevakning av annonser inom utveckling, analys och support. Ansök när en praktikannons publiceras.
 - [Göteborgs Stad](https://goteborg.se/wps/portal?uri=gbglnk%3A202429161128582) – APL för yrkesgymnasium och komvux. Fråga efter datateknik eller programmering och stäm av placeringen med skolan.
+- [Hogia](https://jobb.hogia.se/pages/lia) – Stenungsund. Sök praktik inom IT-teknik, IT-support eller systemutveckling. Hogia tar emot elever från gymnasiet och studerande från YH. Ange praktikveckor och om du kan vara på plats.
 - [OneNetwork Tech](https://onenetwork.se/karriar/jobb/praktik-it-support-2027) – Praktik inom Windows och Microsoft 365. Sista ansökningsdag 31 mars 2027.
 - [Proact](https://karriar.proact.se/jobs/8724759-lia-praktik-oppen-ansokan) – Hjälp användare i servicedesk eller arbeta med nätverk och lagring. För dig som läser på YH eller högskola.
 - [Region Halland](https://regionhalland.varbi.com/nl/what:job/jobID:732953/) – Varberg. Sök IT-praktik inom bland annat support och drift. Praktiken är på halvtid januari–juli 2027 för högskolestudenter eller gymnasieelever i årskurs tre. Sök senast 31 december 2026.
